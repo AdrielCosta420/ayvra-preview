@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e=new Intl.NumberFormat(`pt-BR`,{style:`currency`,currency:`BRL`});function t(t){return e.format(t/100)}function n({fromCents:e,toCents:n}){let r=t(e);return e===n?r:`a partir de ${r}`}function r({fromCents:e,toCents:n}){return e===n?t(e):`de ${t(e)} a ${t(n)}`}export{n,r as t};

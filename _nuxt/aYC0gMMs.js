@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{H as e,k as t}from"#entry";import{t as n}from"./CyspbneL.js";import{d as r}from"./Bjbnob4A.js";var i={};function a(r,i){return e(),t(n,{path:`/modelos`,eyebrow:`Catálogo`,title:`Modelos`,description:`Todos os modelos da Ayvra: shorts, bodies, tops e conjuntos femininos, no atacado e no varejo.`,crumbs:[{name:`Início`,to:`/`},{name:`Modelos`}]})}var o=r(i,[[`render`,a]]);export{o as default};

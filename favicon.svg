@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- The A of the name, in the site's display font, on its accent colour, until the brand's logo arrives. Regenerate the .ico and the touch icon with scripts/make-favicons.sh. -->
+  <rect width="64" height="64" fill="#4a3428"/>
+  <text x="32" y="48" fill="#f4efe9" font-family="Georgia, 'Times New Roman', serif" font-size="46" text-anchor="middle">A</text>
+</svg>
